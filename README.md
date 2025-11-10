@@ -10,7 +10,7 @@ El legendario juego de estrategia en tiempo real donde construías civilizacione
 Precio: 19.99€
 Dónde comprarlo: Steam
 🌐 Ver la página web
-Puedes ver la página web en vivo en:
+Puedes ver la página web en vivo en: https://github.com/carolinagnz/Juegos-de-la-infancia.git
 💻 Tecnologías
 
 HTML5
